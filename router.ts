@@ -2,7 +2,9 @@ import express from "express";
 
 const router = express.Router();
 
-// /api/v1
+import authRouter from "./routes/authRouter.js";
 
+// /api/v1
+router.use("/auth", authRouter);
 
 export default router;
